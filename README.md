@@ -56,7 +56,8 @@ This handheld game is powered by a **rechargeable 18650 battery**, with a **TP40
 | Red LEDs (Lives Indicator) | Life counter | 3 |
 | Push Buttons | User inputs | (4 color) |
 | Buzzer | Sound feedback | 1 |
-| 220Ω Resistors | Current limiting for LEDs | several |
+| 330Ω Resistors | Current limiting for LEDs | several |
+| 470Ω Resistors | Current limiting for Buzzer | several |
 | 10kΩ Resistors | Pulldown for buttons | several |
 | 18650 Li-ion Battery | Power source | 1 |
 | TP4056 Module | Battery charging circuit | 1 |
