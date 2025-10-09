@@ -27,7 +27,6 @@ Each correct input adds a new step to the sequence and speeds up the timing.
 ## ⚙️ Features  
 
 ✅ 4 Color-coded LED buttons (Red, Green, Yellow, Blue)  
-✅ 1 Extra button for buzzer music/announcement  
 ✅ Sound feedback for correct and wrong inputs  
 ✅ 3 lives indicated with red LEDs  
 ✅ Sequence speed increases each round  
@@ -55,7 +54,7 @@ This handheld game is powered by a **rechargeable 18650 battery**, with a **TP40
 | Arduino Nano | Main microcontroller | 1 |
 | LED (Red, Green, Blue, Yellow) | Visual indicators | 4 |
 | Red LEDs (Lives Indicator) | Life counter | 3 |
-| Push Buttons | User inputs | 5 (4 color + 1 music) |
+| Push Buttons | User inputs | (4 color) |
 | Buzzer | Sound feedback | 1 |
 | 220Ω Resistors | Current limiting for LEDs | several |
 | 10kΩ Resistors | Pulldown for buttons | several |
@@ -114,28 +113,13 @@ The rear side contains the battery, boost converter, and TP4056 charging module 
 6. A mistake costs one life (indicated by red LEDs).  
 7. When all three lives are lost, the buzzer plays the “Game Over” sound.  
 
-> 💡 Tip: Use the extra button anytime to play a buzzer melody!  
-
----
-
-## 📸 Full Project Gallery  
-
-| Stage | Image |
-|-------|--------|
-| Breadboard Prototype | ![Breadboard](./docs/BreadBoard.jpg) |
-| Circuit Diagram | ![Diagram](./docs/Circuit_Diagram.png) |
-| Vero Board Assembly | ![Vero Board](./docs/VeroBoard.jpg) |
-| Front Side | ![Front](./docs/Front_Side.jpg) |
-| Back Side | ![Back](./docs/Back_Side.jpg) |
-
 ---
 
 ## ❤️ Personal Note  
 
 > Love you everyone 🥰🥰  
-> This was my **first ever Arduino project**, and it taught me so much about circuits, coding, and creativity.  
-> I built this with very limited components and basic tools, but seeing it come to life was incredibly rewarding.  
-> It’s also the **first time I used a breadboard** and experimented with electronics beyond school-level projects.  
+> This was my **first ever Arduino "Game" project**, and it taught me so much about circuits, coding, and creativity.  
+> I built this with very limited components and basic tools, but seeing it come to life was incredibly rewarding.
 
 ---
 
@@ -144,7 +128,7 @@ The rear side contains the battery, boost converter, and TP4056 charging module 
 **Muhammad Nabin**  
 🎯 Electronics & Embedded Systems Enthusiast  
 📧 [muhammadnabin.dev@gmail.com](mailto:muhammadnabin.dev@gmail.com)  
-🌐 GitHub: [@muhammadnabin-dev](https://github.com/muhammadnabin-dev)  
+🌐 GitHub: [@muhammadnabin-dev](https://github.com/muhammadnabin)  
 
 ---
 
