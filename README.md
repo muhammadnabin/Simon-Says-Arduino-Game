@@ -129,7 +129,7 @@ The rear side contains the battery, boost converter, and TP4056 charging module 
 **Muhammad Nabin**  
 🎯 Electronics & Embedded Systems Enthusiast  
 📧 [muhammadnabin.dev@gmail.com](mailto:muhammadnabin.dev@gmail.com)  
-🌐 GitHub: [@muhammadnabin-dev](https://github.com/muhammadnabin)  
+🌐 GitHub: [@muhammadnabin](https://github.com/muhammadnabin)  
 
 ---
 
