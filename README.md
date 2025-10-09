@@ -136,4 +136,4 @@ The rear side contains the battery, boost converter, and TP4056 charging module 
 ## 📝 License  
 
 This project is released under the **MIT License**.  
-Feel free to use, modify, and share — just give proper credit to the original author.
+Feel free to use, modify, and share — just give proper credit to the author.
