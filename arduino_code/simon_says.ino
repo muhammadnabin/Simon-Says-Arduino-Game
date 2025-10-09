@@ -1,5 +1,7 @@
-//TheTechMortal-https://www.youtube.com/thetechmortal //
-//Ardiuno Simon Says Game By Mohammad Nabin//
+//Muhammad Nabin
+// Electronics & Embedded Systems Enthusiast
+// muhammadnabin.dev@gmail.com
+// GitHub: @muhammadnabin
 #include "LinkedList.h"
 
 #define DEFAULT_BAUD 9600
@@ -205,3 +207,4 @@ void displayGameOver(int score) {
 
 //Nothing here
 void loop() {}
+
