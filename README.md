@@ -8,7 +8,7 @@ A handheld Arduino Nano memory game with four colour buttons, matching LEDs, buz
 
 [![Platform](https://img.shields.io/badge/platform-Arduino%20Nano-00979D?style=flat-square)](https://www.arduino.cc/)
 [![Language](https://img.shields.io/badge/language-Arduino%20C%2B%2B-00599C?style=flat-square)](./arduino_code/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](./LICENSE)
+[![License: Custom Attribution](https://img.shields.io/badge/license-Custom%20Attribution-green?style=flat-square)](./LICENSE)
 [![Release](https://img.shields.io/badge/release-Mark%201.0.0-brightgreen?style=flat-square)](./CHANGELOG.md)
 
 <img src="./docs/Front_Side.jpg" alt="Simon Says Arduino game — front side" width="520">
@@ -170,9 +170,9 @@ See [CHANGELOG.md](./CHANGELOG.md) for the Mark 1.0.0 release notes and project 
 
 ## ⚖️ License
 
-This project is released under the [MIT License](./LICENSE).
+This project is released under the custom [Built by Nabin Attribution Licence](./LICENSE).
 
-Copyright © 2025 Muhammad Nabin. You may use, modify, and share the project under the terms of the licence; please keep the copyright and permission notice included.
+Copyright © 2025–2026 Muhammad Nabin. You may use, copy, modify, and distribute the project, including commercially, but you must retain clear visible credit — **Built by Nabin**, original author **Muhammad Nabin** — and you must not claim the original work as your own or remove/obscure the credit and licence notices. Earlier copies lawfully obtained under the previous MIT License retain their MIT rights; the custom licence applies to this and future versions/distributions from this repository.
 
 ---
 

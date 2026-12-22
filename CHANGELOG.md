@@ -22,9 +22,11 @@ All notable changes to **Simon Says — Arduino Game** are documented in this fi
 - `CHANGELOG.md` for release history.
 - `.gitignore` for common Arduino build outputs and operating-system files.
 
-### Clarified
+### Changed
 
-- The existing MIT License is preserved unchanged: **Copyright © 2025 Muhammad Nabin**.
+- Replaced the previous MIT License with the custom **Built by Nabin Attribution Licence** for Mark 1.0.0 and future versions/distributions from this repository. Use, copying, modification, and distribution — including commercial use — are permitted only with clear visible credit (**Built by Nabin**, original author **Muhammad Nabin**) retained; claiming original authorship or removing/obscuring credit and notices is not permitted. Copies lawfully obtained earlier under the MIT License retain their MIT rights.
+
+### Clarified
 - The current sketch implements four game buttons; it does not implement a separate music button.
 - The included circuit diagram is an early prototype reference and does not exactly match the final sketch pin map.
 - The TP4056 module visible in the build photo uses a USB-C connector.
