@@ -1,0 +1,18 @@
+# Arduino / PlatformIO build outputs
+build/
+.pio/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+*.d
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
