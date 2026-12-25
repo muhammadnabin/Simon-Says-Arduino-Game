@@ -33,7 +33,6 @@ void setup() {
     noTone(buzzer);
     Serial.begin(DEFAULT_BAUD);
     randomSeed(analogRead(0));
-    gameSetup();
 }
 
 //This function serves as the main point of the game, where 
@@ -79,7 +78,6 @@ void waitForStart() {
     noTone(buzzer);
     Serial.println("Starting game!");
     delay(500);
-    playGame();
 }
 
 //Main game logic
@@ -201,10 +199,10 @@ void displayGameOver(int score) {
         delay(SCORE_DELAY);
     }
     Serial.println("Restarting...");
-
-    gameSetup();
 }
 
-//Nothing here
-void loop() {}
+void loop() {
+    gameSetup();
+    playGame();
+}
 
